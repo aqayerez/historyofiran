@@ -1,2 +1,10 @@
-# historyofiran
-A Persian RTL blog about Iranian history, the Shahnameh, and religions
+# روایت تاریخ ایران و شاهنامه و ادیان
+
+وبلاگ فارسی راست‌چین، با دو نسخهٔ پیوندخورده:
+
+- `index.html`: نسخهٔ پنج‌مقاله‌ای
+- `extended.html`: نسخهٔ گستردهٔ سیزده‌مقاله‌ای
+
+جست‌وجوی هر دو صفحه در ۱۸ مقاله انجام می‌شود. فونت Noto Sans Arabic در خود صفحه‌ها به‌صورت محلی تعبیه شده است؛ مجوز SIL Open Font License در `OFL-NotoSansArabic.txt` آمده است.
+
+این مخزن برای میزبانی رایگان با GitHub Pages آماده شده است.
